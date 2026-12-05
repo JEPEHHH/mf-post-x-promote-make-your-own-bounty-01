@@ -1,3 +1,14 @@
+# mf-post-x-promote-make-your-own-bounty-01
+
+[![make.fun](https://make.fun/badge/post-x-promote-make-your-own-bounty-01.svg)](https://make.fun/bounty/post-x-promote-make-your-own-bounty-01)
+[![rank](https://make.fun/badge/post-x-promote-make-your-own-bounty-01/JEPEHHH/mf-post-x-promote-make-your-own-bounty-01/rank.svg)](https://make.fun/bounty/post-x-promote-make-your-own-bounty-01)
+[![reward](https://make.fun/badge/post-x-promote-make-your-own-bounty-01/JEPEHHH/mf-post-x-promote-make-your-own-bounty-01/reward.svg)](https://make.fun/bounty/post-x-promote-make-your-own-bounty-01)
+
+post-x-promote-make-your-own-bounty-01
+
+
+---
+
 # Promote make.fun's make-your-own-bounty post on X
 
 Repository entri untuk kompetisi [`post-x-promote-make-your-own-bounty-01`](https://make.fun/bounty/post-x-promote-make-your-own-bounty-01) di [make.fun](https://make.fun).
